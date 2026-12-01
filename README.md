@@ -2,7 +2,7 @@
 
 A web application designed to help construction sites quickly review flood-related data and warnings by date using USGS data.
 
-**Live Demo:** [[Live Site](https://smayanja3.github.io/simple-api-construction/)]
+**Live Demo:** [Live Site](https://smayanja3.github.io/simple-api-construction/)
 ---
 
 ## ✨ About the Project
